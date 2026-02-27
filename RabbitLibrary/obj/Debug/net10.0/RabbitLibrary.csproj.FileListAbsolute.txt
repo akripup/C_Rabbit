@@ -1,0 +1,15 @@
+C:\PetProjects\C_Rabbit\RabbitLibrary\bin\Debug\net10.0\RabbitLibrary.deps.json
+C:\PetProjects\C_Rabbit\RabbitLibrary\bin\Debug\net10.0\RabbitLibrary.dll
+C:\PetProjects\C_Rabbit\RabbitLibrary\bin\Debug\net10.0\RabbitLibrary.pdb
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\RabbitLibrary.csproj.AssemblyReference.cache
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\RabbitLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\RabbitLibrary.AssemblyInfoInputs.cache
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\RabbitLibrary.AssemblyInfo.cs
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\RabbitLibrary.csproj.CoreCompileInputs.cache
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\RabbitLibrary.dll
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\refint\RabbitLibrary.dll
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\RabbitLibrary.pdb
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\ref\RabbitLibrary.dll
+C:\PetProjects\C_Rabbit\RabbitLibrary\bin\Debug\net10.0\DBLibrary.dll
+C:\PetProjects\C_Rabbit\RabbitLibrary\bin\Debug\net10.0\DBLibrary.pdb
+C:\PetProjects\C_Rabbit\RabbitLibrary\obj\Debug\net10.0\RabbitLi.DF606455.Up2Date

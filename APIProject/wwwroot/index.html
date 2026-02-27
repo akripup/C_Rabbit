@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Создание заказа</title>
+</head>
+<body>
+    <form id="orderForm">
+        <div>
+            <label>Имя клиента:</label>
+            <input type="text" id="customerName" required>
+        </div>
+        <div>
+            <label>Название товара:</label>
+            <input type="text" id="productName" required>
+        </div>
+        <div>
+            <label>Количество:</label>
+            <input type="number" id="quantity" min="1" required>
+        </div>
+        <button type="submit">Создать заказ</button>
+    </form>
+    <div id="message"></div>
+
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const customerName = document.getElementById('customerName').value;
+            const productName = document.getElementById('productName').value;
+            const quantity = parseInt(document.getElementById('quantity').value);
+            
+            const orderData = {
+                CustomerName: customerName,
+                ProductName: productName,
+                Quantity: quantity
+            };
+            
+            try {
+                const response = await fetch('http://localhost:5088/api/orders', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(orderData)
+                });
+                
+                const messageDiv = document.getElementById('message');
+                
+                if (response.ok) {
+                    const order = await response.json();
+                    messageDiv.textContent = `Заказ создан! ID: ${order.id}`;
+                    document.getElementById('orderForm').reset();
+                } else {
+                    messageDiv.textContent = 'Ошибка при создании заказа';
+                }
+            } catch (error) {
+                document.getElementById('message').textContent = 'Ошибка соединения: ' + error.message;
+            }
+        });
+    </script>
+</body>
+</html>

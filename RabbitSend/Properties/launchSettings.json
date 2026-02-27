@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "RabbitSend": {
+      "commandName": "Project"
+    },
+    "lupapupa": {
+      "commandName": "Project",
+      "commandLineArgs": "lupapupalupa"
+    }
+  }
+}
